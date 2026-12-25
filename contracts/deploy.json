@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "FootbridgeVault99b8",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "founder_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
